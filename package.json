@@ -1,0 +1,26 @@
+{
+  "name": "market-intel",
+  "version": "1.0.0",
+  "description": "Market news, price feeds, and monitoring alerts microservice",
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/tsx/dist/cli.mjs src/index.ts",
+    "start": "node node_modules/tsx/dist/cli.mjs src/index.ts",
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^5.0.1",
+    "dotenv": "^16.4.7",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.1",
+    "@types/uuid": "^10.0.0"
+  }
+}
